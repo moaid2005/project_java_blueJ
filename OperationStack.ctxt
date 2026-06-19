@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=OperationStack
+comment0.text=\r\n\ OperationStack\ \u2014\ LIFO\ Stack\ that\ tracks\ all\ system\ operations.\r\n\ Supports\ Undo\ (pop)\ functionality.\r\n
+comment1.params=
+comment1.target=OperationStack()
+comment2.params=description\ studentId
+comment2.target=void\ push(java.lang.String,\ int)
+comment2.text=\r\n\ Pushes\ a\ new\ operation\ onto\ the\ top\ of\ the\ stack.\r\n\ @param\ description\ Operation\ description\r\n\ @param\ studentId\ \ \ Related\ student\ ID\r\n\ Complexity\:\ O(1)\r\n
+comment3.params=
+comment3.target=boolean\ pop()
+comment3.text=\r\n\ Removes\ the\ top\ operation\ (Undo).\r\n\ @return\ true\ if\ successful,\ false\ if\ stack\ is\ empty\r\n\ Complexity\:\ O(1)\r\n
+comment4.params=
+comment4.target=void\ peekTop()
+comment4.text=\r\n\ Shows\ the\ most\ recent\ operation\ without\ removing\ it.\r\n\ Complexity\:\ O(1)\r\n
+comment5.params=
+comment5.target=void\ displayHistory()
+comment5.text=\r\n\ Displays\ the\ full\ operation\ history\ (newest\ first).\r\n\ Complexity\:\ O(n)\r\n
+comment6.params=
+comment6.target=boolean\ isEmpty()
+comment7.params=
+comment7.target=int\ getSize()
+numComments=8

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=RegistrationQueue
+comment0.text=\r\n\ RegistrationQueue\ \u2014\ FIFO\ Queue\ for\ handling\ course\ registration\ requests.\r\n\ First\ request\ in\ is\ the\ first\ to\ be\ processed.\r\n
+comment1.params=
+comment1.target=RegistrationQueue()
+comment2.params=studentId\ courseName
+comment2.target=void\ enqueue(int,\ java.lang.String)
+comment2.text=\r\n\ Adds\ a\ registration\ request\ to\ the\ rear\ of\ the\ queue.\r\n\ @param\ studentId\ \ Student\ ID\r\n\ @param\ courseName\ Course\ being\ requested\r\n\ Complexity\:\ O(1)\r\n
+comment3.params=
+comment3.target=boolean\ dequeue()
+comment3.text=\r\n\ Processes\ (removes)\ the\ front\ registration\ request.\r\n\ @return\ true\ if\ successful,\ false\ if\ queue\ is\ empty\r\n\ Complexity\:\ O(1)\r\n
+comment4.params=
+comment4.target=void\ peekFront()
+comment4.text=\r\n\ Shows\ the\ front\ request\ without\ removing\ it.\r\n\ Complexity\:\ O(1)\r\n
+comment5.params=
+comment5.target=void\ displayQueue()
+comment5.text=\r\n\ Displays\ all\ pending\ registration\ requests.\r\n\ Complexity\:\ O(n)\r\n
+comment6.params=
+comment6.target=boolean\ isEmpty()
+comment7.params=
+comment7.target=int\ getSize()
+numComments=8

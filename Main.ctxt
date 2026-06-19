@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=Main
+comment0.text=\r\n\ Main\ entry\ point\ \u2014\ EdTech\ System\ (Computer\ Institute\ Management)\r\n\ Implements\:\ Linked\ List\ |\ Queue\ (FIFO)\ |\ Stack\ (LIFO)\ |\ BST\r\n
+comment1.params=prompt
+comment1.target=int\ readInt(java.lang.String)
+comment2.params=prompt
+comment2.target=double\ readDouble(java.lang.String)
+comment3.params=
+comment3.target=void\ pause()
+comment4.params=list\ opStack
+comment4.target=void\ menuStudentList(StudentList,\ OperationStack)
+comment5.params=queue\ opStack
+comment5.target=void\ menuQueue(RegistrationQueue,\ OperationStack)
+comment6.params=opStack
+comment6.target=void\ menuStack(OperationStack)
+comment7.params=bst\ list
+comment7.target=void\ menuBST(TopStudentsBST,\ StudentList)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9

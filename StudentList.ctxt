@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=StudentList
+comment0.text=\r\n\ StudentList\ \u2014\ Singly\ Linked\ List\ to\ manage\ student\ records.\r\n\ Supports\ add,\ remove,\ search,\ and\ display\ operations.\r\n
+comment1.params=
+comment1.target=StudentList()
+comment2.params=id\ name\ gpa
+comment2.target=boolean\ addStudent(int,\ java.lang.String,\ double)
+comment2.text=\r\n\ Adds\ a\ new\ student\ at\ the\ end\ of\ the\ list.\r\n\ @param\ id\ \ \ Unique\ student\ ID\r\n\ @param\ name\ Student\ name\r\n\ @param\ gpa\ \ GPA\ (0.0\ \u2013\ 4.0)\r\n\ @return\ true\ if\ added,\ false\ if\ ID\ already\ exists\r\n\ Complexity\:\ O(n)\r\n
+comment3.params=id
+comment3.target=boolean\ removeStudent(int)
+comment3.text=\r\n\ Removes\ a\ student\ by\ ID.\r\n\ @param\ id\ Student\ ID\ to\ remove\r\n\ @return\ true\ if\ found\ and\ removed,\ false\ otherwise\r\n\ Complexity\:\ O(n)\r\n
+comment4.params=id
+comment4.target=edtech.StudentList.StudentNode\ findStudent(int)
+comment4.text=\r\n\ Searches\ for\ a\ student\ by\ ID.\r\n\ @param\ id\ Student\ ID\r\n\ @return\ StudentNode\ if\ found,\ null\ otherwise\r\n\ Complexity\:\ O(n)\r\n
+comment5.params=
+comment5.target=void\ displayAll()
+comment5.text=\r\n\ Displays\ all\ students\ in\ a\ formatted\ table.\r\n\ Complexity\:\ O(n)\r\n
+comment6.params=
+comment6.target=int\ getCount()
+comment7.params=
+comment7.target=edtech.StudentList.StudentNode\ getHead()
+numComments=8
