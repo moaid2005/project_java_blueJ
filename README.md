@@ -10,4 +10,4 @@
 ## كيفية التشغيل:
 1. تأكد من تثبيت [BlueJ](https://www.bluej.org/).
 2. افتح البرنامج واختر **Open Project** وحدد هذا المجلد.
-3. اضغط على **Compile** ثم شغل دالة الـ **main** في كلاس `Main`.
+3. اضغط على **Compile** ثم شغل دالة الـ **main** في كلاس `Main`."# project_java_blueJ" 
